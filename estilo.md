@@ -115,10 +115,10 @@ Varía también:
 - Señales de un proveedor estafa
 
 ## Aprendizajes de los datos (se actualiza cada día)
-**Actualizado: 29 nov 2026** (Metricool, 22 nov - 29 nov Madrid, solo carruseles PHOTO con más de 12 h). **La ventana sigue VACÍA: 0 carruseles publicados en TikTok en los últimos 7 días, 0 visitas, 0 comentarios.**
-- 🚨 **21 días sin publicar en TikTok: lo último es del 8 nov 12:35.** Ayer (28 nov) = 0 publicaciones, 0 visitas, y no se generó ningún carrusel nuevo (el último del historial sigue siendo del 22 nov 23:35). Metricool no tiene NADA programado del 22 nov al 10 dic. Los 35 carruseles de la semana 16-22 nov siguen "listo, sin programar" (instrucciones en `salida/JARVIS_programar_semana_2026-11-16.md`).
+**Actualizado: 30 nov 2026** (Metricool, 23 nov - 30 nov Madrid, solo carruseles PHOTO con más de 12 h). **La ventana sigue VACÍA: 0 carruseles publicados en TikTok en los últimos 7 días, 0 visitas, 0 comentarios.**
+- 🚨 **22 días sin publicar en TikTok: lo último es del 8 nov 12:35.** Ayer (29 nov) = 0 publicaciones, 0 visitas, y no se generó ningún carrusel nuevo (el último del historial sigue siendo del 22 nov 23:35). Metricool no tiene NADA programado del 23 nov al 14 dic. Los 35 carruseles de la semana 16-22 nov siguen "listo, sin programar" (instrucciones en `salida/JARVIS_programar_semana_2026-11-16.md`).
 - **Mejores / peores**: no hay ningún carrusel medible esta semana, así que no hay top 3 ni peor 3. No se sacan conclusiones nuevas.
-- **Última referencia (ya fuera de ventana, 25 oct - 8 nov)**: mejores "cosas que Vinted no te deja vender 🚫" (2.642 visitas, 1 com.), "¿cuál decías tú?" 29 oct 16:20 (2.187, 0 com.), devoluciones 5 nov 16:25 (2.045, 0 com.), mensajes/estafas 09:35 (1.673 y 1.542, 1 y 0 com.). Peores: serie de proveedores "parte 3-6" (249-297, 0 com.) y reflexiones/mentalidad de noche (296-365, 0 com.).
+- **Última referencia (ya fuera de ventana, 1-8 nov)**: mejores "cosas que Vinted no te deja vender 🚫" 8 nov 09:40 (2.642 visitas, 1 com.), devoluciones 5 nov 16:25 (2.045, 0 com.), mensajes falsos 2 nov 09:35 (1.673, 1 com.) y estafas 5 nov 09:35 (1.542, 0 com.). Peores: serie de proveedores "parte 4-6" a las 20:30 (271-297, 0 com.) y reflexiones de noche 23:30 (329-365, 0-1 com.).
 - **Franja, nº de diapositivas y guía del CTA**: sin datos nuevos. Se mantienen las pistas anteriores (08:30-09:30 y 16:20-17:30 las mejores franjas, 5 diapositivas, guía "pack").
 
 **Reglas (sin cambios: no hay datos nuevos)**
