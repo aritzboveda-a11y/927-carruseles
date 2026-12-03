@@ -115,10 +115,10 @@ Varía también:
 - Señales de un proveedor estafa
 
 ## Aprendizajes de los datos (se actualiza cada día)
-**Actualizado: 2 dic 2026** (Metricool, 25 nov - 2 dic Madrid; también revisado 10 nov - 2 dic, solo carruseles PHOTO con más de 12 h). **La ventana sigue VACÍA: 0 carruseles publicados en TikTok en los últimos 7 días, 0 visitas, 0 comentarios.**
-- 🚨 **24 días sin publicar en TikTok: lo último es del 8 nov 12:35.** Ayer (1 dic) = 0 publicaciones, 0 visitas, y no se generó ningún carrusel nuevo (el último del historial sigue siendo del 22 nov 23:35). Metricool no tiene NADA programado del 24 nov al 20 dic. Los 35 carruseles de la semana 16-22 nov siguen "listo, sin programar" (instrucciones en `salida/JARVIS_programar_semana_2026-11-16.md`).
+**Actualizado: 3 dic 2026** (Metricool, 26 nov - 3 dic Madrid; también revisado 1 nov - 3 dic, solo carruseles PHOTO con más de 12 h). **La ventana sigue VACÍA: 0 carruseles publicados en TikTok en los últimos 7 días, 0 visitas, 0 comentarios.**
+- 🚨 **25 días sin publicar en TikTok: lo último es del 8 nov 11:35.** Ayer (2 dic) = 0 publicaciones, 0 visitas, y no se generó ningún carrusel nuevo (el último del historial sigue siendo del 22 nov 23:35). Metricool no tiene NADA programado del 3 al 20 dic. Los 35 carruseles de la semana 16-22 nov siguen "listo, sin programar" (instrucciones en `salida/JARVIS_programar_semana_2026-11-16.md`).
 - **Mejores / peores**: no hay ningún carrusel medible esta semana, así que no hay top 3 ni peor 3. No se sacan conclusiones nuevas.
-- **Última referencia (ya fuera de ventana, 1-8 nov)**: mejores "cosas que Vinted no te deja vender 🚫" 8 nov 09:40 (2.642 visitas, 1 com.), devoluciones 5 nov 16:25 (2.045, 0 com.), mensajes falsos 2 nov 09:35 (1.673, 1 com.) y estafas 5 nov 09:35 (1.542, 0 com.). Peores: serie de proveedores "parte 4-6" a las 20:30 (271-297, 0 com.) y reflexiones de noche 23:30 (329-365, 0-1 com.).
+- **Última referencia (ya fuera de ventana, 1-8 nov, 37 carruseles)**: mejores "cosas que Vinted no te deja vender 🚫" 8 nov 08:40 (2.642 visitas, 1 com.), devoluciones 5 nov 16:25 (2.045, 0 com.), mensajes falsos 2 nov 08:35 (1.673, 1 com.) y estafas 5 nov 08:35 (1.542, 0 com.). Peores: serie de proveedores "parte 4-6" a las 19:30 (271-297, 0 com.) y reflexiones de noche 22:30 (329-365, 0-1 com.). (Horas de Metricool; en Madrid suelen ser +1 h.)
 - **Franja, nº de diapositivas y guía del CTA**: sin datos nuevos. Se mantienen las pistas anteriores (08:30-09:30 y 16:20-17:30 las mejores franjas, 5 diapositivas, guía "pack").
 
 **Reglas (sin cambios: no hay datos nuevos)**
@@ -129,7 +129,7 @@ Varía también:
 5. **Fuera reflexiones de noche sin consejo, comparaciones Vinted/Wallapop y serie de proveedores como catálogo**. A las 20:30/23:30: aprendizajes propios o lista negativa ("lo que NO compraría").
 
 **Temas/ganchos a priorizar los próximos días** (ya están hechos: publicar estos primero, aunque su fecha haya pasado)
-- ❌ **Descartados**: los dos de Black Friday (salida/2026-11-20_1235 y salida/2026-11-20_2340): ya pasó. No publicarlos. Con diciembre empezando, "lo que NO compraría para revender en Navidad 🚫🎄" (salida/2026-11-18_2040) es el más actual: publicarlo esta semana a las 20:30.
+- ❌ **Descartados**: los dos de Black Friday (salida/2026-11-20_1235 y salida/2026-11-20_2340): ya pasó. No publicarlos. Con diciembre en marcha, "lo que NO compraría para revender en Navidad 🚫🎄" (salida/2026-11-18_2040) es el más actual: publicarlo esta semana a las 20:30.
 1. "3 cosas que nunca debes aceptar como vendedor en Vinted 🚫" (salida/2026-11-21_0935) — riesgo en lista concreta, el formato que mejor iba. Publicar a las 09:30.
 2. "3 cosas de tu perfil de Vinted que hacen que no te compren 🚩" (salida/2026-11-22_0940) — riesgo en lista concreta.
 3. "me devolvieron una prenda manchada que no estaba así 😤" (salida/2026-11-19_1730) — historia de devolución, la 2ª mejor franja/tema. Publicar a las 17:00-17:30.
